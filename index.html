@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nos repas</title>
+<!-- Appli sans serveur : tout se charge depuis ce dossier, rien ne part vers l'extérieur. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="Les repas, les courses et le stock de la maison. Les données restent sur l'appareil.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F3F6F1">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Nos repas">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"></div>
+<input id="fichier-json" type="file" accept=".json,application/json" hidden>
+<input id="fichier-photo" type="file" accept="image/*" hidden>
+<noscript>Cette appli a besoin de JavaScript.</noscript>
+<script src="preact.min.js"></script>
+<script src="core.js"></script>
+<script src="base.js"></script>
+<script src="moteur.js"></script>
+<script src="ecrans.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
